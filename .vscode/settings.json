@@ -1,0 +1,8 @@
+{
+  "python.analysis.typeCheckingMode": "standard",
+  "black-formatter.args": [
+    "--line-length",
+    "78"
+  ],
+  "editor.tabSize": 4
+}
